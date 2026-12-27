@@ -1,4 +1,3 @@
-
 use opaque_index_map::{
     GetDisjointMutError,
     TypeProjectedIndexMap,

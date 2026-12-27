@@ -1,6 +1,6 @@
 [package]
 name = "opaque_polyfill"
-version = "2.0.0"
+version = "2.1.0"
 rust-version = "1.101.0"
 edition = "2024"
 publish = false
