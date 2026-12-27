@@ -66,7 +66,7 @@ const fn min_non_zero_capacity(size: usize) -> usize {
 
 // Central function for reserve error handling.
 #[cold]
-#[cfg_attr(feature = "nightly", optimize(size))]
+#[optimize(size)]
 #[track_caller]
 fn handle_error(err: TryReserveError) -> ! {
     match err.kind() {

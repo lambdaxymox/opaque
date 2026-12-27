@@ -388,7 +388,7 @@ where
 
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!(
                 "replace_insert index out of bounds: Got index `{index}`. Need index `{index}` <= len, where len is `{length}`."
@@ -430,7 +430,7 @@ where
 
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!(
                 "shift_insert index out of bounds: Got index `{index}`. Need index `{index}` <= len, where len is `{length}`."
@@ -467,7 +467,7 @@ where
 
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!("swap_remove index out of bounds: Got `{index}`, length is `{length}`.");
         }
@@ -496,7 +496,7 @@ where
 
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!("shift_remove index out of bounds: Got `{index}`, length is `{length}`.");
         }
@@ -845,7 +845,7 @@ where
 
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds(at: usize, len: usize) -> ! {
             panic!("`at` split index (is {at}) should be <= len (is {len})");
         }
